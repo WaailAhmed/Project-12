@@ -1,0 +1,60 @@
+/* style.css */
+.bg-dark-purple {
+    background-color: #4a148c;
+}
+
+.text-dark-purple {
+    color: #4a148c;
+}
+
+.bg-light-purple {
+    background-color: #f3e5f5;
+}
+
+.text-light-purple {
+    color: #e1bee7;
+}
+
+.btn-light-purple {
+    background-color: #e1bee7;
+    border-color: #e1bee7;
+    color: #4a148c;
+}
+
+.btn-light-purple:hover {
+    background-color: #ce93d8;
+    border-color: #ce93d8;
+}
+
+.hero {
+    background-color: #7e57c2;
+    min-height: 80vh;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23ffffff' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.border-light-purple {
+    border-color: #e1bee7 !important;
+}
+
+.nav-link:hover {
+    color: #e1bee7 !important;
+}
+
+.shadow {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+
+.partner-logo {
+    max-height: 100px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
